@@ -1,7 +1,10 @@
+automerge:
+  enabled: true
+  delete_branch: true 
+  merge_strategy: squash
+
 apply_requirements:
-  checks:
-  - approved:
-      enabled: true
-    tag_query: and
+  create_completed_apply_check_on_noop: true
+
 engine:
   name: tofu
