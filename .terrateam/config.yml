@@ -1,5 +1,8 @@
-when_modified:
-  autoplan: false
+destination_branches:
+  - main
+  - dev
+
 
 engine:
   name: tofu
+
