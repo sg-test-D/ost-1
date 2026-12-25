@@ -1,19 +1,13 @@
+automerge:
+  enabled: true
 engine:
-  name: stategraph
-  tf_cmd: tofu
-
-workflows:
-  - tag_query: dir:tf
-    lock_policy: apply
-    plan:
-      - type: run
-        cmd: ['${TERRATEAM_ROOT}/.terrateam/ensure-state.sh']
-        visible_on: always
-      - type: init
-      - type: plan
-    apply:
-      - type: run
-        cmd: ['${TERRATEAM_ROOT}/.terrateam/ensure-state.sh']
-        visible_on: always
-      - type: init
-      - type: apply
+  name: tofu
+dirs:
+  tf:
+    workspaces:
+      workspace1:
+        tags:
+        - workspace1
+      workspace2:
+        tags:
+        - workspace2
