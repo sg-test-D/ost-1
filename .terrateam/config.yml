@@ -1,5 +1,13 @@
-# A pull request whose apply fails; then a push of an empty configuration gives a plan that finds
-# no changes, and the next apply command writes the failed apply check again.
+# An open pull request whose plan is held open by a hook, so that the test can push to
+# the feature branch while the plan runs (RFD 2356).
 
 engine:
   name: tofu
+
+hooks:
+  plan:
+    pre:
+    - cmd:
+      - 'sleep'
+      - '60'
+      type: run
