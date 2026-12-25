@@ -1,5 +1,8 @@
 access_control:
   enabled: true
-  terrateam_config_update: []
+  policies:
+  - plan:
+    - repo:admin
+    tag_query: ''
 engine:
   name: tofu
