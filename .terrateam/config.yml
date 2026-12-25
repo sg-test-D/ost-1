@@ -1,2 +1,13 @@
 engine:
   name: tofu
+notifications:
+  plan:
+    dirspace_apply_commands:
+      enabled: true
+dirs:
+  tf:
+    workspaces:
+      dev-aps1:
+        tags: [dev]
+      prod-use1:
+        tags: [prod]
