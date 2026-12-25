@@ -1,16 +1,11 @@
+indexer:
+  enabled: true
+
 access_control:
   enabled: true
+  files:
+    other_files/README.md: ['user:terrateam-test-user01']
   policies:
-  - apply: []
-    plan:
-    - '*'
-    tag_query: dir:tf2
-  - apply:
-    - '*'
-    plan:
-    - '*'
-    tag_query: ''
-engine:
-  name: tofu
-when_modified:
-  autoplan: false
+  - tag_query: ''
+    plan: ['*']
+    apply: ['*']
