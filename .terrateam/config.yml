@@ -1,2 +1,7 @@
+dirs:
+  infra:
+    when_modified:
+      prechecks:
+        - user: ['!terrateam_test_user01']
 engine:
   name: tofu
