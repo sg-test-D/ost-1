@@ -1,2 +1,9 @@
+dirs:
+  infra:
+    when_modified:
+      file_patterns: ['${DIR}/*.tf', 'docs/**']
 engine:
   name: tofu
+when_modified:
+  prechecks:
+    - file_patterns: ['!docs/**']
